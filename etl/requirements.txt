@@ -1,0 +1,5 @@
+requests
+pandas
+rasterio
+numpy
+psycopg2-binary
